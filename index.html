@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MC Panel">
+<meta name="theme-color" content="#5a0f24">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light only">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon Cherry · Panel</title>
+<meta name="claude:search" content="Panel privado de una tienda de regalos: guarda los pedidos que llegan por WhatsApp con su estado, muestra el menú de productos de cada nivel de la bolsita sorpresa según los gustos de la clienta, y calcula costos y ganancia por producto y por nivel. Estilo rosado y ordenado, como un tablero de tienda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light!important;--bg:#fff4f7;--pink:#ffcfdd;--ink:#5a1236;--soft:#9b4f72;--card:#fff;--line:#f6c3d4;--hot:#e5336a;--ok:#1f7a55;--warn:#a8540b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.wrap{max-width:1240px;margin:auto;padding-inline:16px}.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--soft)}td.n,th.n{text-align:right;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.syncbtns{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.btn.sm{min-height:38px;padding:6px 14px;font-size:14px;background:#fff;color:var(--hot)}
+.btn.ghost2{background:transparent;color:#fff;border:2px solid #ffffffaa}
+.sync{background:#fff;border:2px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}
+.sync textarea{width:100%;min-height:90px;font-size:12px;word-break:break-all}
+</style>
+</head>
+<body>
+<style>
+.head{background:var(--ink);color:var(--bg)}
+.head .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:end}
+.head h1{font-size:clamp(30px,5vw,44px)}
+.head p{margin:4px 0 0;opacity:.85}
+.stats{display:flex;gap:18px;flex-wrap:wrap}
+.stats div{font-weight:700}.stats b{display:block;font-family:Fredoka;font-size:30px;color:#ff8db1}
+.tabs{display:flex;gap:8px;padding-block:14px;position:sticky;top:0;background:var(--bg);z-index:5;border-bottom:2px solid var(--line)}
+.tab{min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-weight:800;flex:none}
+.tab[aria-selected=true]{background:var(--hot);border-color:var(--hot);color:#fff}
+.pane{padding-block:22px}.pane[hidden]{display:none}
+.box{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px}
+.btn{min-height:44px;padding:8px 18px;border-radius:99px;border:0;background:var(--hot);color:#fff;font-weight:800}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+textarea,input,select{width:100%;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:8px 10px;font-size:16px;min-height:44px}
+textarea{min-height:150px}
+.note{font-size:14px;color:var(--soft)}
+.warn{color:var(--warn);font-weight:800}.ok{color:var(--ok);font-weight:800}
+</style>
+<header class="head"><div class="wrap">
+  <div><h1>Panel de Mon Cherry</h1><p>Solo para ti. No compartas este link con clientas.</p>
+    <div class="syncbtns"><button class="btn sm" id="syCopy">Copiar cambios</button><button class="btn sm ghost2" id="syPaste">Pegar cambios</button></div></div>
+  <div class="stats"><div><b id="sNew">0</b>pedidos nuevos</div><div><b id="sPend">0</b>por despachar</div><div><b id="sSales">$0</b>vendido</div></div>
+</div></header>
+<div class="wrap"><div class="tabs scroll" role="tablist">
+  <button class="tab" data-tab="pedidos" aria-selected="true">Pedidos</button>
+  <button class="tab" data-tab="armar" aria-selected="false">Armar bolsita</button>
+  <button class="tab" data-tab="menus" aria-selected="false">Menús de la sorpresa</button>
+  <button class="tab" data-tab="costos" aria-selected="false">Catálogo y costos</button>
+</div></div>
+<div class="wrap"><div class="sync" id="syBox" hidden>
+  <div id="syOut" hidden><b>Código copiado</b><p class="note">Ábrelo en el otro dispositivo, toca <b>Pegar cambios</b> y pega este código. Si no se copió solo, mantén presionado el texto y cópialo.</p><textarea id="syTxt" readonly></textarea></div>
+  <div id="syIn" hidden><b>Pegar cambios del otro dispositivo</b><p class="note">Pega aquí el código que copiaste allá. Se suman los pedidos, y la inversión, ventas por fuera, costos y la bolsita que estás armando quedan como allá.</p><textarea id="syPasteTxt" placeholder="MONCHERRY:…"></textarea>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn" id="syApply">Aplicar cambios</button><button class="btn ghost" id="syCancel">Cancelar</button></div></div>
+  <p class="note" id="syNote"></p>
+</div></div>
+
+<style>
+.ped{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:18px;align-items:start}
+.order{border:2px solid var(--line);border-radius:18px;padding:14px;display:grid;gap:8px;background:var(--card)}
+.order header{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center}
+.order h3{font-size:22px}
+.order ul{margin:0;padding-left:18px}
+.pill{border-radius:99px;padding:2px 10px;font-weight:800;font-size:13px;background:var(--pink)}
+.menuhint{background:var(--pink);border-radius:12px;padding:8px 12px;font-size:14px}
+.orders{display:grid;gap:12px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.filters button{min-height:40px;border-radius:99px;border:2px solid var(--line);background:var(--card);padding:4px 12px;font-weight:800}
+.filters button[aria-pressed=true]{border-color:var(--hot);color:var(--hot)}
+@media(max-width:860px){.ped{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pane wrap" id="p-pedidos">
+<style>
+.recup{margin-bottom:18px}
+.recup h2{font-size:26px}
+.track{position:relative;height:30px;border-radius:99px;background:var(--pink);overflow:hidden;margin:8px 0 4px}
+.track i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;transition:width .8s cubic-bezier(.2,.9,.3,1)}
+.track .inv{background:linear-gradient(90deg,#ff8db1,#e5336a)}
+.track .gan{background:linear-gradient(90deg,#6fd6a8,#1f9e6a)}
+.track b{position:absolute;inset:0;display:grid;place-items:center;font-size:14px;color:var(--ink);font-weight:800;text-shadow:0 0 4px var(--card)}
+.rrow{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:800}
+.rlist{list-style:none;margin:6px 0;padding:0}
+.rlist li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:4px 0;border-bottom:1px dashed var(--line)}
+.rlist input{min-height:38px;padding:4px 8px}.rlist .rv{width:130px;text-align:right;font-weight:800}
+.rlist button{border:0;background:none;color:var(--soft);font-size:18px;width:32px;height:32px}
+.radd{display:grid;grid-template-columns:minmax(0,1fr) 130px auto;gap:6px;margin-top:6px}
+.badge{display:inline-block;background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok);border-radius:99px;padding:2px 12px;font-weight:800}
+details summary{cursor:pointer;font-weight:800;margin-top:10px}
+</style>
+  <div class="box recup" id="recup"></div>
+  <div class="ped">
+    <div class="box">
+      <h2 style="font-size:26px">Guardar un pedido</h2>
+      <p class="note">Copia el mensaje que te llegó por WhatsApp y pégalo aquí. El panel lee el código, los productos, el total y la tarjetita.</p>
+      <label for="paste" class="note" style="font-weight:800">Mensaje de la clienta</label>
+      <textarea id="paste" placeholder="Hola, quiero hacer este pedido…"></textarea>
+      <div id="preview" class="note" style="margin:8px 0"></div>
+      <button class="btn" id="saveOrder">Guardar pedido</button>
+      <p class="note" id="storeNote"></p>
+    </div>
+    <div>
+      <div class="filters" id="filters"></div>
+      <div class="orders" id="orders"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.lvlhead{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline;margin:26px 0 10px}
+.lvlhead h2{font-size:32px}.lvlhead .pr{font-family:Fredoka;font-size:30px;color:var(--hot)}
+.menus{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}
+.menu h3{font-size:19px;margin-bottom:6px}
+.menu td{padding:5px 4px;font-size:14px}
+.menu tfoot td{font-weight:800;border-bottom:0}
+</style>
+<style>
+.arm{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:860px){.arm{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{min-height:42px;padding:6px 14px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-weight:800}
+.chip[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#fff}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px;max-height:520px;overflow:auto}
+.pk{min-height:64px;text-align:left;border:2px solid var(--line);background:var(--card);border-radius:14px;padding:8px 10px;font-weight:700;font-size:14px;line-height:1.25}
+.pk small{display:block;color:var(--soft);font-weight:800}
+.pk.fit{border-color:var(--ok)}
+.pk:active{transform:scale(.97)}
+.sum{position:sticky;top:80px}
+.big{font:700 36px Fredoka,sans-serif;line-height:1}
+.bar{height:14px;border-radius:99px;background:var(--pink);overflow:hidden;margin:6px 0 2px}
+.bar i{display:block;height:100%;background:var(--hot);transition:width .3s}
+.bar i.ok{background:var(--ok)}
+.al{list-style:none;margin:10px 0;padding:0}
+.al li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px dashed var(--line)}
+.al button{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);background:transparent;font-weight:800}
+.kv{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin:10px 0}
+.kv span:nth-child(even){text-align:right;font-weight:800;white-space:nowrap}
+.tip{border-radius:14px;padding:10px 12px;font-weight:800;margin:8px 0}
+.tip.ok{background:color-mix(in srgb,var(--ok) 15%,transparent)}
+.tip.warn{background:color-mix(in srgb,var(--warn) 15%,transparent)}
+</style>
+<section class="pane wrap" id="p-armar" hidden>
+  <p class="note">Escoge la bolsita que pidió la clienta y ve tocando cada cosita a medida que la metes. Aquí ves cuánto vale, cuánto te cuesta, cuánto ganas y si todavía le cabe algo más.</p>
+  <div class="chips" id="aLv"></div>
+  <div class="arm">
+    <div class="box">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input id="aQ" placeholder="Buscar producto…" style="flex:1 1 200px" aria-label="Buscar producto"><button class="btn ghost" id="aMenu">Cargar menú sugerido</button></div>
+      <div class="chips" id="aG"></div>
+      <div class="chips" id="aCat"></div>
+      <div class="picks" id="aPicks"></div>
+    </div>
+    <div class="box sum">
+      <label for="aFor" style="font-weight:800;font-size:14px">Para (pedido o clienta)</label><input id="aFor" placeholder="Ej: MC-K3F2 · Laura">
+      <div id="aSum" style="margin-top:12px"></div>
+    </div>
+  </div>
+</section>
+
+<section class="pane wrap" id="p-menus" hidden>
+  <p class="note">Cada nivel tiene un menú fijo por gusto. El precio del nivel es: los productos del menú más barato con el descuento de la sorpresa (8% menos, audífonos a $80.000) + lo que te cuesta la bolsa, las bolsitas de aluminio, la pegatina y los regalitos de cortesía. Así ningún gusto vale en tienda menos de lo que paga la clienta. Tus costos de Temu y del mayorista ya están cargados; puedes cambiarlos en Catálogo y costos.</p>
+  <div id="menus"></div>
+</section>
+
+<style>
+.costs input{min-height:38px;padding:4px 8px;width:110px;text-align:right}
+.flag{font-size:12px;font-weight:800;border-radius:8px;padding:1px 6px;background:var(--pink);white-space:nowrap}
+.alert{border-left:5px solid var(--warn);padding:10px 14px;background:var(--card);border-radius:12px;margin:12px 0}
+</style>
+<section class="pane wrap" id="p-costos" hidden>
+  <div class="alert"><b class="warn">Fuera de la página de clientas:</b> el dije de peluche (perrito de personaje) y la funda para AirPods con la gatita del moño son personajes con marca registrada. No los puse en la tienda. Si tu proveedor tiene licencia oficial, muéstramela y los agregamos.</div>
+  <div class="alert"><b class="warn">Precios por unidad propuestos:</b> los productos marcados como «propuesto» son piezas de kits que tú no les pusiste precio. Revísalos y dime si los cambio.</div>
+  <p class="note">Escribe cuánto te costó cada producto (con envío). Se guarda solo y calcula tu ganancia.</p>
+  <div class="scroll box costs"><table><thead><tr><th>Producto</th><th class="n">Precio</th><th class="n">En sorpresa</th><th class="n">Tu costo</th><th class="n">Ganancia</th></tr></thead><tbody id="costRows"></tbody></table></div>
+  <h2 style="font-size:26px;margin:24px 0 10px">Empaque</h2>
+  <div class="scroll box"><table><thead><tr><th>Insumo</th><th class="n">Compra</th><th class="n">Por unidad</th></tr></thead><tbody id="packRows"></tbody></table></div>
+</section>
+
+<script>
+{
+const DATA={"products": [{"id": "diadema", "cat": "spa", "name": "Diadema para maquillarte", "price": 10000, "img": ["diadema_rosa", "diadema_cafe"], "opts": {"label": "Color", "list": [{"v": "Rosa", "img": "diadema_rosa"}, {"v": "Café", "img": "diadema_cafe"}]}, "desc": "Diadema de peluche con moño. Te sujeta el pelo mientras te lavas la cara o te maquillas.", "only": false, "kit": null, "propuesto": false, "sp": 9200}, {"id": "munequeras", "cat": "spa", "name": "Muñequeras para lavarte la cara", "price": 8000, "img": ["munequeras_rosa", "munequeras_cafe"], "opts": {"label": "Color", "list": [{"v": "Rosa", "img": "munequeras_rosa"}, {"v": "Café", "img": "munequeras_cafe"}]}, "desc": "Par de muñequeras absorbentes. Evitan que el agua te escurra por los brazos cuando te lavas la cara.", "only": false, "kit": null, "propuesto": false, "sp": 7400}, {"id": "limpiadora", "cat": "spa", "name": "Esponja limpiadora", "price": 6000, "img": ["limpiadora_rosa", "limpiadora_cafe"], "opts": {"label": "Color", "list": [{"v": "Rosa", "img": "limpiadora_rosa"}, {"v": "Café", "img": "limpiadora_cafe"}]}, "desc": "Almohadilla reutilizable para desmaquillarte con agua o con tu desmaquillante. Se lava y se vuelve a usar.", "only": false, "kit": null, "propuesto": false, "sp": 5500}, {"id": "esponja", "cat": "maquillaje", "name": "Esponja de maquillaje", "price": 6000, "img": ["esponja_rosa", "esponja_cafe"], "opts": {"label": "Color", "list": [{"v": "Rosa", "img": "esponja_rosa"}, {"v": "Café", "img": "esponja_cafe"}]}, "desc": "Para base y corrector. Úsala húmeda para que el acabado quede natural.", "only": false, "kit": null, "propuesto": false, "sp": 5500}, {"id": "mediana", "cat": "maquillaje", "name": "Esponja mediana", "price": 4000, "img": ["mediana_rosa", "mediana_cafe"], "opts": {"label": "Color", "list": [{"v": "Rosa", "img": "mediana_rosa"}, {"v": "Café", "img": "mediana_cafe"}]}, "desc": "Para corrector, contorno y zonas pequeñas.", "only": false, "kit": null, "propuesto": false, "sp": 3700}, {"id": "mini", "cat": "maquillaje", "name": "Mini esponja", "price": 2000, "img": ["mini_rosa", "mini_cafe"], "opts": {"label": "Color", "list": [{"v": "Rosa", "img": "mini_rosa"}, {"v": "Café", "img": "mini_cafe"}]}, "desc": "Para debajo de los ojos y los detalles.", "only": false, "kit": null, "propuesto": false, "sp": 1800}, {"id": "puffs", "cat": "maquillaje", "name": "Puff de polvo", "price": 5000, "img": ["puffs_rosa", "puffs_cafe"], "opts": {"label": "Color", "list": [{"v": "Rosa", "img": "puffs_rosa"}, {"v": "Café", "img": "puffs_cafe"}]}, "desc": "Para aplicar polvo suelto o compacto y sellar el maquillaje.", "only": false, "kit": null, "propuesto": false, "sp": 4600}, {"id": "gloss", "cat": "labios", "name": "Bálsamo labial brillante", "price": 8000, "img": ["gloss2", "gloss3", "gloss4"], "opts": {"label": "Tono", "list": [{"v": "Tono 1", "img": "gloss4"}, {"v": "Tono 2", "img": "gloss4"}, {"v": "Tono 3", "img": "gloss4"}, {"v": "Tono 4", "img": "gloss4"}, {"v": "Tono 5", "img": "gloss4"}, {"v": "Tono 6", "img": "gloss4"}]}, "desc": "Brillo con punta blanda y aroma dulce. Da brillo y un color suave. Mira los 6 tonos en la foto de la muestra.", "only": false, "kit": null, "propuesto": false, "sp": 7400}, {"id": "labial", "cat": "labios", "name": "Labial brillante hidratante", "price": 11000, "img": ["labial4", "labial1", "labial2", "labial3", "labial5"], "opts": {"label": "Tono", "list": [{"v": "Rosa", "img": null}, {"v": "Coral", "img": null}, {"v": "Rojo", "img": null}, {"v": "Canela", "img": null}, {"v": "Chocolate", "img": null}]}, "desc": "Brillo líquido con efecto mojado. Hidrata y deja los labios jugosos.", "only": false, "kit": null, "propuesto": false, "sp": 10100}, {"id": "wnp", "cat": "labios", "name": "Bálsamo mini", "price": 2500, "img": ["wnp3", "wnp2", "wnp1"], "opts": {"label": "Sabor", "list": [{"v": "Miel", "img": "wnp_miel"}, {"v": "Rosa", "img": "wnp_rosa"}, {"v": "Original", "img": "wnp_original"}, {"v": "Aguacate", "img": "wnp_aguacate"}, {"v": "Sakura", "img": "wnp_sakura"}, {"v": "Durazno con miel", "img": "wnp_durazno"}]}, "desc": "Bálsamo en tarrito de 7 g. Suaviza los labios resecos. Cabe en cualquier bolsillo.", "only": false, "kit": null, "propuesto": false, "sp": 2300}, {"id": "leeaceite", "cat": "labios", "name": "Aceite labial de día", "price": 8000, "img": ["lee_aceite", "lee_aceite2"], "desc": "Aceite con brillo para el día. Hidrata y da un tono rosado transparente.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 7400}, {"id": "leenoche", "cat": "labios", "name": "Bálsamo labial de noche", "price": 7000, "img": ["lee_noche", "lee_noche2", "lee_ambos"], "desc": "Mascarilla para labios. Aplícala antes de dormir y amaneces con los labios suaves.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 6400}, {"id": "mfresa", "cat": "piel", "name": "Mascarilla facial de fresa", "price": 7000, "img": ["masc_fresa"], "desc": "Velo facial de un solo uso con extracto de fresa. Hidrata. Déjalo 15 a 20 minutos y retíralo.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 6400}, {"id": "msadoer", "cat": "piel", "name": "Mascarilla con ácido salicílico", "price": 6000, "img": ["masc_sadoer"], "desc": "Velo facial con ácido salicílico, centella y niacinamida, pensado para piel grasa. Déjalo 15 a 20 minutos.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 5500}, {"id": "mojos", "cat": "piel", "name": "Parches para ojos", "price": 3000, "img": ["masc_ojos"], "desc": "Par de parches de gel para debajo de los ojos, con retinol y colágeno. Déjalos 15 a 20 minutos.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 2800}, {"id": "guasha", "cat": "piel", "name": "Gua sha de acero", "price": 7000, "img": ["guasha1", "guasha2"], "desc": "Masajeador facial en forma de corazón, de acero inoxidable. Úsalo con crema o aceite, deslizando de adentro hacia afuera. Se lava con agua y jabón.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 6400}, {"id": "ganchos", "cat": "accesorios", "name": "Pinza para el pelo", "price": 5000, "img": ["gancho1", "gancho3"], "opts": {"label": "Color", "list": [{"v": "Según disponibilidad", "img": null}]}, "desc": "Pinza garra rectangular de 6,3 cm, acabado mate. Hay varios colores.", "only": false, "kit": null, "propuesto": false, "sp": 4600}, {"id": "carterita", "cat": "accesorios", "name": "Monedero de peluche", "price": 8000, "img": ["cartera1", "cartera2"], "opts": {"label": "Estampado", "list": [{"v": "Según disponibilidad", "img": null}]}, "desc": "Monedero suave con estampado de leopardo y broche metálico. Para monedas, audífonos o tu bálsamo.", "only": false, "kit": null, "propuesto": false, "sp": 7400}, {"id": "perfume", "cat": "accesorios", "name": "Perfume de bolsillo", "price": 6000, "img": ["perfume"], "opts": {"label": "Aroma", "list": [{"v": "Falda escocesa (floral)", "img": null}, {"v": "Té verde", "img": null}, {"v": "Ciudad fresca", "img": null}, {"v": "Jugo de verano (frutal)", "img": null}, {"v": "Gardenia y jazmín", "img": null}, {"v": "Jardín de Monet", "img": null}, {"v": "Rosa silvestre", "img": null}]}, "desc": "Mini perfume en spray, para llevar en la cartera.", "only": false, "kit": null, "propuesto": false, "sp": 5500}, {"id": "cosmetiquera", "cat": "accesorios", "name": "Cosmetiquera acolchada", "price": 25000, "img": ["cosme_rosa", "cosme_lila", "cosme_dentro"], "opts": {"label": "Color", "list": [{"v": "Rosa", "img": "cosme_rosa"}, {"v": "Lila", "img": "cosme_lila"}]}, "desc": "Cosmetiquera acolchada con asa. Por dentro tiene un bolsillo transparente para brochas. Mide 19,5 × 16,5 × 7,5 cm.", "only": false, "kit": null, "propuesto": false, "sp": 23000}, {"id": "cartera", "cat": "accesorios", "name": "Cartera de hombro con moño", "price": 68000, "img": ["bolso_negro", "bolso_blanco"], "opts": {"label": "Color", "list": [{"v": "Negra", "img": "bolso_negro"}, {"v": "Blanca", "img": "bolso_blanco"}]}, "desc": "Cartera de hombro con moño y cadena de perlas. Trae una correa larga para llevarla cruzada.", "only": false, "kit": null, "propuesto": false, "sp": 62600}, {"id": "bumbum", "cat": "kits", "name": "Kit corporal Bum Bum", "price": 35000, "img": ["bumbum"], "desc": "Splash corporal de 40 ml, gel de ducha de 90 ml y crema corporal, en una cosmetiquera transparente. El rojo huele a ciruela y vainilla, y el naranja a pistacho y caramelo.", "opts": {"label": "Aroma", "list": [{"v": "Rojo · ciruela y vainilla", "img": "bumbum"}, {"v": "Naranja · pistacho y caramelo", "img": "bumbum"}]}, "only": false, "kit": null, "propuesto": false, "sp": 32200}, {"id": "bb_splash", "cat": "kits", "name": "Splash corporal Bum Bum", "price": 14000, "img": ["bb_splash_rojo", "bb_splash_naranja"], "desc": "Splash para el cuerpo y el pelo, 40 ml.", "kit": "bumbum", "propuesto": true, "opts": {"label": "Aroma", "list": [{"v": "Rojo · ciruela y vainilla", "img": "bb_splash_rojo"}, {"v": "Naranja · pistacho y caramelo", "img": "bb_splash_naranja"}]}, "only": false, "sp": 12900}, {"id": "bb_gel", "cat": "kits", "name": "Gel de ducha Bum Bum", "price": 13000, "img": ["bb_gel_rojo", "bb_gel_naranja"], "desc": "Gel de ducha hidratante, 90 ml.", "kit": "bumbum", "propuesto": true, "opts": {"label": "Aroma", "list": [{"v": "Rojo · ciruela y vainilla", "img": "bb_gel_rojo"}, {"v": "Naranja · pistacho y caramelo", "img": "bb_gel_naranja"}]}, "only": false, "sp": 12000}, {"id": "bb_crema", "cat": "kits", "name": "Crema corporal Bum Bum", "price": 15000, "img": ["bb_crema_rojo", "bb_crema_naranja"], "desc": "Crema hidratante para el cuerpo.", "kit": "bumbum", "propuesto": true, "opts": {"label": "Aroma", "list": [{"v": "Rojo · ciruela y vainilla", "img": "bb_crema_rojo"}, {"v": "Naranja · pistacho y caramelo", "img": "bb_crema_naranja"}]}, "only": false, "sp": 13800}, {"id": "kitcentella", "cat": "kits", "name": "Kit viajero Centella asiática (5 piezas)", "price": 44000, "img": ["centella_viajero"], "desc": "Rutina completa en tamaño de viaje: limpiador, tónico, loción, suero y crema. La centella calma la piel.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 40500}, {"id": "cv_limp", "cat": "kits", "name": "Limpiador Centella (viaje)", "price": 10000, "img": ["cv_limp"], "desc": "Paso 1: lava tu cara mañana y noche.", "kit": "kitcentella", "propuesto": true, "opts": null, "only": false, "sp": 9200}, {"id": "cv_tonico", "cat": "kits", "name": "Tónico Centella (viaje)", "price": 10000, "img": ["cv_tonico"], "desc": "Paso 2: aplica con las manos o con un algodón.", "kit": "kitcentella", "propuesto": true, "opts": null, "only": false, "sp": 9200}, {"id": "cv_locion", "cat": "kits", "name": "Loción Centella (viaje)", "price": 10000, "img": ["cv_locion"], "desc": "Paso 4: hidrata después del suero.", "kit": "kitcentella", "propuesto": true, "opts": null, "only": false, "sp": 9200}, {"id": "cv_suero", "cat": "kits", "name": "Suero Centella (viaje)", "price": 12000, "img": ["cv_suero"], "desc": "Paso 3: 2 o 3 gotas en todo el rostro.", "kit": "kitcentella", "propuesto": true, "opts": null, "only": false, "sp": 11000}, {"id": "cv_crema", "cat": "kits", "name": "Crema Centella (viaje)", "price": 12000, "img": ["cv_crema"], "desc": "Paso 5: sella la hidratación.", "kit": "kitcentella", "propuesto": true, "opts": null, "only": false, "sp": 11000}, {"id": "kitrosas", "cat": "kits", "name": "Kit de lujo Rosas y ácido hialurónico (6 piezas)", "price": 75000, "img": ["rosas_caja", "rosas_grupo", "rosas_par"], "desc": "Rutina de 6 pasos para hidratar: limpiador, tónico, suero, loción, crema y contorno de ojos.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 69000}, {"id": "ro_limp", "cat": "kits", "name": "Limpiador Rosas", "price": 13000, "img": ["ro_limp"], "desc": "Paso 1: limpieza en espuma, mañana y noche.", "kit": "kitrosas", "propuesto": true, "opts": null, "only": false, "sp": 12000}, {"id": "ro_tonico", "cat": "kits", "name": "Tónico Rosas", "price": 16000, "img": ["ro_tonico"], "desc": "Paso 2: equilibra e hidrata.", "kit": "kitrosas", "propuesto": true, "opts": null, "only": false, "sp": 14700}, {"id": "ro_suero", "cat": "kits", "name": "Suero Rosas", "price": 16000, "img": ["ro_suero"], "desc": "Paso 3: 2 o 3 gotas.", "kit": "kitrosas", "propuesto": true, "opts": null, "only": false, "sp": 14700}, {"id": "ro_locion", "cat": "kits", "name": "Loción Rosas", "price": 16000, "img": ["ro_locion"], "desc": "Paso 4: hidratación ligera.", "kit": "kitrosas", "propuesto": true, "opts": null, "only": false, "sp": 14700}, {"id": "ro_crema", "cat": "kits", "name": "Crema Rosas", "price": 16000, "img": ["ro_crema"], "desc": "Paso 5: crema hidratante.", "kit": "kitrosas", "propuesto": true, "opts": null, "only": false, "sp": 14700}, {"id": "ro_contorno", "cat": "kits", "name": "Contorno de ojos Rosas", "price": 13000, "img": ["ro_contorno"], "desc": "Paso 6: toquecitos alrededor del ojo.", "kit": "kitrosas", "propuesto": true, "opts": null, "only": false, "sp": 12000}, {"id": "kitarroz", "cat": "kits", "name": "Kit de lujo Arroz (6 piezas)", "price": 75000, "img": ["arroz_caja", "arroz_grupo"], "desc": "Rutina de 6 pasos con extracto de arroz: limpiador, tónico, esencia, loción, crema y contorno de ojos.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 69000}, {"id": "ar_limp", "cat": "kits", "name": "Limpiador Arroz", "price": 13000, "img": ["ar_limp"], "desc": "Paso 1: limpieza suave, mañana y noche.", "kit": "kitarroz", "propuesto": true, "opts": null, "only": false, "sp": 12000}, {"id": "ar_tonico", "cat": "kits", "name": "Tónico Arroz", "price": 16000, "img": ["ar_tonico"], "desc": "Paso 2: hidrata y suaviza.", "kit": "kitarroz", "propuesto": true, "opts": null, "only": false, "sp": 14700}, {"id": "ar_esencia", "cat": "kits", "name": "Esencia Arroz", "price": 16000, "img": ["ar_esencia"], "desc": "Paso 3: 2 o 3 gotas.", "kit": "kitarroz", "propuesto": true, "opts": null, "only": false, "sp": 14700}, {"id": "ar_locion", "cat": "kits", "name": "Loción Arroz", "price": 16000, "img": ["ar_locion"], "desc": "Paso 4: hidratación ligera.", "kit": "kitarroz", "propuesto": true, "opts": null, "only": false, "sp": 14700}, {"id": "ar_crema", "cat": "kits", "name": "Crema Arroz", "price": 16000, "img": ["ar_crema"], "desc": "Paso 5: crema hidratante.", "kit": "kitarroz", "propuesto": true, "opts": null, "only": false, "sp": 14700}, {"id": "ar_contorno", "cat": "kits", "name": "Contorno de ojos Arroz", "price": 13000, "img": ["ar_contorno"], "desc": "Paso 6: toquecitos alrededor del ojo.", "kit": "kitarroz", "propuesto": true, "opts": null, "only": false, "sp": 12000}, {"id": "kitacne", "cat": "kits", "name": "Kit para piel grasa Centella (6 piezas)", "price": 60000, "img": ["acne_grupo", "acne_grupo2"], "desc": "Rutina de 6 pasos para piel grasa o con granitos: limpiador, tónico, suero, crema, contorno de ojos y velo facial.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 55200}, {"id": "ac_limp", "cat": "kits", "name": "Limpiador Centella piel grasa", "price": 12000, "img": ["acne_limpiador"], "desc": "Paso 1: limpia los poros, mañana y noche.", "kit": "kitacne", "propuesto": true, "opts": null, "only": false, "sp": 11000}, {"id": "ac_tonico", "cat": "kits", "name": "Tónico Centella piel grasa", "price": 13000, "img": ["acne_tonico"], "desc": "Paso 2: calma y refresca.", "kit": "kitacne", "propuesto": true, "opts": null, "only": false, "sp": 12000}, {"id": "ac_suero", "cat": "kits", "name": "Suero Centella piel grasa", "price": 13000, "img": ["acne_suero"], "desc": "Paso 3: 2 o 3 gotas.", "kit": "kitacne", "propuesto": true, "opts": null, "only": false, "sp": 12000}, {"id": "ac_crema", "cat": "kits", "name": "Crema Centella piel grasa", "price": 14000, "img": ["acne_crema"], "desc": "Paso 4: hidrata sin engrasar.", "kit": "kitacne", "propuesto": true, "opts": null, "only": false, "sp": 12900}, {"id": "ac_contorno", "cat": "kits", "name": "Contorno de ojos Centella", "price": 11000, "img": ["acne_contorno"], "desc": "Paso 5: toquecitos alrededor del ojo.", "kit": "kitacne", "propuesto": true, "opts": null, "only": false, "sp": 10100}, {"id": "ac_velo", "cat": "kits", "name": "Velo facial Centella", "price": 6000, "img": ["acne_velo"], "desc": "Paso 6: 1 o 2 veces por semana, 15 a 20 minutos.", "kit": "kitacne", "propuesto": true, "opts": null, "only": false, "sp": 5500}, {"id": "iluminador", "cat": "kits", "name": "Masajeador facial iluminador + suero", "price": 60000, "img": ["iluminador", "iluminador_serum"], "desc": "Masajeador eléctrico con cabeza de corazón y suero iluminador de 40 ml. Se venden juntos.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 55200}, {"id": "lifting", "cat": "kits", "name": "Masajeador facial lifting + crema", "price": 60000, "img": ["lifting"], "desc": "Masajeador eléctrico para rostro y cuello con crema nutritiva de 50 g. Se venden juntos.", "opts": null, "only": false, "kit": null, "propuesto": false, "sp": 55200}, {"id": "audifonos", "cat": "sorpresa", "name": "Audífonos inalámbricos", "price": 90000, "sp": 80000, "only": true, "desc": "Solo en la bolsita sorpresa.", "opts": null, "img": [], "kit": null, "propuesto": false}, {"id": "toallitas", "cat": "sorpresa", "name": "Toallitas húmedas", "price": 6000, "only": true, "desc": "Solo en la bolsita sorpresa.", "opts": null, "img": [], "kit": null, "propuesto": false, "sp": 5500}, {"id": "conejo", "cat": "sorpresa", "name": "Llaverito de conejito", "price": 0, "sp": 0, "only": true, "img": ["conejo"], "desc": "Regalo de cortesía en cada bolsita.", "opts": null, "kit": null, "propuesto": false}], "levels": [{"id": "n1", "name": "Mimo", "items": 6, "bolsa": "pequeña", "premium": [], "cortesia": ["toallitas"], "menus": {"maquillaje": ["labial", "gloss", "leeaceite", "leenoche", "diadema", "carterita"], "piel": ["ro_suero", "mfresa", "msadoer", "guasha", "limpiadora", "diadema"], "accesorios": ["carterita", "perfume", "labial", "diadema", "munequeras", "gloss"], "sorprendeme": ["labial", "mfresa", "perfume", "diadema", "puffs", "bb_splash"]}, "sums": {"maquillaje": {"cat": 52000, "sp": 47900, "lips": 4}, "piel": {"cat": 52000, "sp": 47700, "lips": 0}, "accesorios": {"cat": 51000, "sp": 47000, "lips": 2}, "sorprendeme": {"cat": 53000, "sp": 48700, "lips": 1}}, "empaque": 7187, "cort_costo": 462, "price": 55000, "valor": 57000}, {"id": "n2", "name": "Consentida", "items": 8, "bolsa": "mediana", "premium": ["cosmetiquera"], "cortesia": ["toallitas", "wnp"], "menus": {"maquillaje": ["cosmetiquera", "labial", "gloss", "leeaceite", "leenoche", "esponja", "diadema", "carterita"], "piel": ["ro_suero", "ro_crema", "ar_esencia", "guasha", "mfresa", "mojos", "limpiadora", "diadema"], "accesorios": ["cosmetiquera", "carterita", "perfume", "diadema", "munequeras", "ganchos", "gloss", "labial"], "sorprendeme": ["cosmetiquera", "bb_crema", "labial", "mfresa", "perfume", "diadema", "gloss", "puffs"]}, "sums": {"maquillaje": {"cat": 83000, "sp": 76400, "lips": 4}, "piel": {"cat": 81000, "sp": 74400, "lips": 0}, "accesorios": {"cat": 81000, "sp": 74600, "lips": 2}, "sorprendeme": {"cat": 87000, "sp": 80000, "lips": 2}}, "empaque": 9574, "cort_costo": 2100, "price": 87000, "valor": 89500}, {"id": "n3", "name": "Reina", "items": 10, "bolsa": "grande", "premium": ["cartera", "audifonos"], "cortesia": ["conejo", "toallitas", "wnp"], "menus": {"maquillaje": ["cartera", "cosmetiquera", "labial", "gloss", "leeaceite", "leenoche", "esponja", "puffs", "mediana", "diadema"], "piel": ["cosmetiquera", "ro_suero", "ro_crema", "ro_tonico", "ar_esencia", "ro_contorno", "ro_locion", "guasha", "ar_crema", "ar_tonico"], "accesorios": ["cartera", "cosmetiquera", "carterita", "perfume", "diadema", "munequeras", "ganchos", "guasha", "gloss", "labial"], "sorprendeme": ["audifonos", "labial", "gloss", "perfume", "diadema", "carterita", "mfresa", "bb_crema", "munequeras", "leeaceite"]}, "sums": {"maquillaje": {"cat": 152000, "sp": 139900, "lips": 4}, "piel": {"cat": 157000, "sp": 144300, "lips": 0}, "accesorios": {"cat": 156000, "sp": 143600, "lips": 2}, "sorprendeme": {"cat": 171000, "sp": 154600, "lips": 3}}, "empaque": 11867, "cort_costo": 7977, "price": 160000, "valor": 160500}], "gustos": [["maquillaje", "Maquillaje y labios"], ["piel", "Cuidado de piel"], ["accesorios", "Accesorios y spa"], ["sorprendeme", "Sorpréndeme"]], "discount": 0.92, "defcost": {"diadema": 1160, "munequeras": 928, "limpiadora": 696, "esponja": 696, "mediana": 464, "mini": 232, "puffs": 580, "gloss": 2327, "labial": 2336, "wnp": 1638, "leeaceite": 4708, "leenoche": 4708, "mfresa": 3144, "msadoer": 850, "mojos": 650, "guasha": 3054, "ganchos": 1123, "carterita": 3915, "perfume": 2383, "cosmetiquera": 13504, "cartera": 41489, "bumbum": 14500, "kitcentella": 12800, "kitrosas": 35500, "kitarroz": 35500, "kitacne": 26000, "iluminador": 26000, "lifting": 26000, "toallitas": 462, "audifonos": 56000, "conejo": 5877, "bb_splash": 4833, "bb_gel": 4488, "bb_crema": 5179, "cv_limp": 2370, "cv_tonico": 2370, "cv_locion": 2370, "cv_suero": 2844, "cv_crema": 2844, "ro_limp": 5128, "ro_tonico": 6311, "ro_suero": 6311, "ro_locion": 6311, "ro_crema": 6311, "ro_contorno": 5128, "ar_limp": 5128, "ar_tonico": 6311, "ar_esencia": 6311, "ar_locion": 6311, "ar_crema": 6311, "ar_contorno": 5128, "ac_limp": 4522, "ac_tonico": 4899, "ac_suero": 4899, "ac_crema": 5275, "ac_contorno": 4145, "ac_velo": 2261}, "emp": {"bolsa_pequeña": 3395, "bolsa_mediana": 4837, "bolsa_grande": 6185, "bolsa_aluminio": 315, "mini_bolsa": 380, "pegatina": 67}};
+const P=DATA.products, PM=Object.fromEntries(P.map(p=>[p.id,p])), LV=DATA.levels, G=Object.fromEntries(DATA.gustos);
+const PACK=[['20 mini bolsas para labiales',8000,20],['20 bolsas grandes de empaque',63000,20],['10 bolsas medianas',25000,10],['10 bolsas pequeñas',17000,10],['97 pegatinas de agradecimiento',7000,97],['60 bolsitas de aluminio para la sorpresa',19000,60],['Soporte para cámara',21000,1]];
+const ST=['nuevo','pagado','empacado','enviado'];
+const $=i=>document.getElementById(i);
+const money=n=>(n<0?'-':'')+'$'+Math.abs(Math.round(n)).toLocaleString('es-CO');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let orders=[],costs={},filter='todos',db=null;
+
+// ---- storage: base de datos del panel, o este navegador si no está disponible
+const LS={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
+async function saveOrderDoc(o){if(db){await db.doc('orders/'+o.id).set(o)}else{orders=orders.filter(x=>x.id!==o.id).concat(o);LS.set('bm_orders',orders);renderOrders()}}
+async function delOrderDoc(id){if(db){await db.doc('orders/'+id).delete()}else{orders=orders.filter(x=>x.id!==id);LS.set('bm_orders',orders);renderOrders()}}
+let costTimer=null;function saveCosts(){clearTimeout(costTimer);costTimer=setTimeout(()=>{LS.set('bm_costs',costs);if(db){try{db.doc('config/costs').set({c:JSON.parse(JSON.stringify(costs))}).catch(()=>{})}catch(_){}}},600)}
+
+// ---- parse WhatsApp message
+const byName=Object.fromEntries(P.map(p=>[p.name.toLowerCase(),p]));
+function parse(t){
+  const o={id:'',lines:[],total:0,nombre:'',ciudad:'',cel:'',barrio:'',dir:'',indic:'',para:'',de:'',msg:'',raw:t};
+  const c=t.match(/Pedido\s+((?:BM|MO|MC)-[A-Z0-9]+)/);o.id=c?c[1]:'MO-'+Date.now().toString(36).toUpperCase().slice(-5);
+  t.split(/\n/).forEach(r=>{
+    const m=r.match(/^\s*•\s*(\d+)\s*×\s*(.+?)\s*—\s*\$([\d.]+)/);
+    if(m){const qty=+m[1],txt=m[2],sub=+m[3].replace(/\./g,'');const s=txt.match(/^Bolsita sorpresa (\S+)\s*\((.*)\)$/);
+      if(s){const lv=LV.find(l=>l.name===s[1]);o.lines.push({t:'s',qty,level:lv?lv.id:'',gustos:s[2],sub})}
+      else{const om=txt.match(/^(.*?)\s*\((.*)\)$/);const name=om?om[1]:txt,opt=om?om[2]:'';const p=byName[name.toLowerCase()];o.lines.push({t:'p',qty,id:p?p.id:'',name,opt,sub})}}
+    let k;if(k=r.match(/^Total:\s*\$([\d.]+)/))o.total=+k[1].replace(/\./g,'');
+    if(k=r.match(/^Nombre:\s*(.*)/))o.nombre=k[1];if(k=r.match(/^Ciudad:\s*(.*)/))o.ciudad=k[1];if(k=r.match(/^Celular:\s*(.*)/))o.cel=k[1];if(k=r.match(/^Barrio:\s*(.*)/))o.barrio=k[1];if(k=r.match(/^Direcci[oó]n:\s*(.*)/))o.dir=k[1];if(k=r.match(/^Indicaciones:\s*(.*)/))o.indic=k[1];
+    if(k=r.match(/^Para:\s*(.*)/))o.para=k[1];if(k=r.match(/^De:\s*(.*)/))o.de=k[1];if(k=r.match(/^Mensaje:\s*(.*)/))o.msg=k[1];
+  });
+  return o;
+}
+function gustoKey(txt){const t=txt.toLowerCase();const ks=Object.entries(G).filter(([k,n])=>t.includes(n.toLowerCase())).map(([k])=>k);return ks.length?ks:['sorprendeme']}
+function menuHint(l){const lv=LV.find(v=>v.id===l.level);if(!lv)return '';const ks=gustoKey(l.gustos);
+  return ks.map(k=>`<div class="menuhint"><b>Menú ${esc(lv.name)} · ${esc(G[k])}:</b> ${lv.menus[k].map(i=>esc(PM[i].name)).join(', ')} <b>+ cortesía:</b> ${lv.cortesia.map(i=>esc(PM[i].name)).join(', ')}</div>`).join('')+(ks.length>1?'<div class="note">Marcó varios gustos: mezcla los dos menús hasta completar '+lv.items+' productos.</div>':'')}
+
+function renderOrders(){
+  orders.sort((a,b)=>(b.at||0)-(a.at||0));
+  $('sNew').textContent=orders.filter(o=>o.status==='nuevo').length;
+  $('sPend').textContent=orders.filter(o=>o.status!=='enviado').length;
+  renderRecup();
+  $('sSales').textContent=money(orders.filter(o=>o.status!=='nuevo').reduce((a,o)=>a+(o.total||0),0));
+  $('filters').innerHTML=['todos',...ST].map(f=>`<button data-f="${f}" aria-pressed="${filter===f}">${f==='todos'?'Todos':f[0].toUpperCase()+f.slice(1)} (${f==='todos'?orders.length:orders.filter(o=>o.status===f).length})</button>`).join('');
+  const list=orders.filter(o=>filter==='todos'||o.status===filter);
+  $('orders').innerHTML=list.length?list.map(o=>`<article class="order"><header><h3>${esc(o.id)}</h3><span class="pill">${money(o.total||0)}</span>
+    <select data-st="${esc(o.id)}" aria-label="Estado" style="width:auto">${ST.map(s=>`<option ${o.status===s?'selected':''} value="${s}">${s[0].toUpperCase()+s.slice(1)}</option>`).join('')}</select></header>
+    <div class="note">${esc(o.nombre||'Sin nombre')}${o.ciudad?' · '+esc(o.ciudad):''} · ${o.at?new Date(o.at).toLocaleString('es-CO'):''}</div>
+    ${o.dir||o.cel?`<div class="note"><b>Envío</b> · ${esc(o.dir||'')}${o.barrio?', '+esc(o.barrio):''}${o.indic?' · '+esc(o.indic):''}${o.cel?'<br>Cel: '+esc(o.cel):''}</div>`:''}
+    <ul>${(o.lines||[]).map(l=>l.t==='s'?`<li>${l.qty} × Bolsita sorpresa ${esc((LV.find(v=>v.id===l.level)||{}).name||'')} (${esc(l.gustos)})</li>`:`<li>${l.qty} × ${esc(l.name)}${l.opt?' · '+esc(l.opt):''}${l.id?'':' <span class="warn">(no está en el catálogo)</span>'}</li>`).join('')}</ul>
+    ${(o.lines||[]).filter(l=>l.t==='s').map(menuHint).join('')}
+    ${o.para||o.de||o.msg?`<div class="note"><b>Tarjetita</b> · Para: ${esc(o.para)} · De: ${esc(o.de)}<br>${esc(o.msg)}</div>`:''}
+    <div><button class="btn ghost" data-del="${esc(o.id)}">Borrar</button></div></article>`).join(''):'<p class="note">Todavía no hay pedidos aquí. Pega el primer mensaje de WhatsApp a la izquierda.</p>';
+}
+
+function cost(id){const v=costs[id];return typeof v==='number'?v:null}
+function renderMenus(){
+  $('menus').innerHTML=LV.map(l=>`<div class="lvlhead"><h2>${esc(l.name)}</h2><span class="pr">${money(l.price)}</span><span class="note">${l.items} productos + cortesía (${l.cortesia.map(i=>esc(PM[i].name)).join(', ')}) · bolsita ${esc(l.bolsa)} · empaque ${money(l.empaque)}</span></div>
+  <div class="menus">${Object.entries(l.menus).map(([g,ids])=>{const all=[...ids,...l.cortesia];const sc=all.reduce((a,i)=>a+PM[i].price,0),ss=ids.reduce((a,i)=>a+PM[i].sp,0);
+    const miss=all.filter(i=>PM[i].price>0&&cost(i)===null);const cs=all.reduce((a,i)=>a+(cost(i)||0),0);const gan=l.price-cs-l.empaque;
+    return `<div class="box menu"><h3>${esc(G[g])}</h3><table><thead><tr><th>Producto</th><th class="n">Tienda</th><th class="n">Sorpresa</th></tr></thead><tbody>
+    ${ids.map(i=>`<tr><td>${esc(PM[i].name)}</td><td class="n">${money(PM[i].price)}</td><td class="n">${money(PM[i].sp)}</td></tr>`).join('')}
+    ${l.cortesia.map(i=>`<tr><td>${esc(PM[i].name)} <span class="flag">cortesía</span></td><td class="n">${PM[i].price?money(PM[i].price):'—'}</td><td class="n">gratis</td></tr>`).join('')}</tbody>
+    <tfoot><tr><td>Valor que recibe</td><td class="n">${money(sc)}</td><td class="n">${money(ss)}</td></tr>
+    <tr><td colspan="3">${miss.length?`<span class="warn">Faltan ${miss.length} costos para calcular la ganancia</span>`:`Ganancia: <span class="${gan>0?'ok':'warn'}">${money(gan)}</span> (${Math.round(gan/l.price*100)}%)`}</td></tr></tfoot></table></div>`}).join('')}</div>`).join('');
+}
+function renderCosts(){
+  const rows=P.filter(p=>p.price>0);
+  $('costRows').innerHTML=rows.map(p=>{const c=cost(p.id);const g=c===null?'':`<span class="${p.price-c>0?'ok':'warn'}">${money(p.price-c)} · ${Math.round((p.price-c)/p.price*100)}%</span>`;
+    return `<tr><td>${esc(p.name)} ${p.propuesto?'<span class="flag">propuesto</span>':''}${p.only?'<span class="flag">solo sorpresa</span>':''}${p.kit?'<span class="flag">del '+esc(PM[p.kit].name)+'</span>':''}</td><td class="n">${money(p.price)}</td><td class="n">${money(p.sp)}</td><td class="n"><input inputmode="numeric" data-cost="${p.id}" value="${c===null?'':c}" aria-label="Costo de ${esc(p.name)}"></td><td class="n" id="g-${p.id}">${g}</td></tr>`}).join('');
+  $('packRows').innerHTML=PACK.map(([n,c,q])=>`<tr><td>${esc(n)}</td><td class="n">${money(c)}</td><td class="n">${money(c/q)}</td></tr>`).join('');
+}
+
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.tab){document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',String(t===b)));['pedidos','armar','menus','costos'].forEach(t=>$('p-'+t).hidden=t!==d.tab);return}
+  if(d.f){filter=d.f;renderOrders();return}
+  if(b.id==='saveOrder'){const t=$('paste').value.trim();if(!t)return;const o=parse(t);if(!o.lines.length){$('preview').innerHTML='<span class="warn">No encontré productos en ese mensaje.</span>';return}
+    const old=orders.find(x=>x.id===o.id);o.status=old?old.status:'nuevo';o.at=old?old.at:Date.now();
+    b.disabled=true;try{await saveOrderDoc(o);$('paste').value='';$('preview').innerHTML=`<span class="ok">Pedido ${esc(o.id)} guardado.</span>`}catch(_){$('preview').innerHTML='<span class="warn">No se pudo guardar. Intenta de nuevo.</span>'}b.disabled=false;return}
+  if(d.del){const o=orders.find(x=>x.id===d.del);if(!o)return;if(b.dataset.sure){delOrderDoc(o.id)}else{b.dataset.sure='1';b.textContent='Toca otra vez para borrar'}return}
+});
+document.addEventListener('change',e=>{const s=e.target.dataset.st;if(s){const o=orders.find(x=>x.id===s);if(o)saveOrderDoc({...o,status:e.target.value})}});
+document.addEventListener('input',e=>{
+  const id=e.target.dataset.cost;if(id){const v=e.target.value.replace(/\D/g,'');if(v)costs[id]=+v;else delete costs[id];
+    const c=cost(id),p=PM[id];$('g-'+id).innerHTML=c===null?'':`<span class="${p.price-c>0?'ok':'warn'}">${money(p.price-c)} · ${Math.round((p.price-c)/p.price*100)}%</span>`;saveCosts();renderMenus();renderArmar();return}
+  if(e.target.id==='paste'){const t=e.target.value.trim();if(!t){$('preview').textContent='';return}const o=parse(t);$('preview').innerHTML=o.lines.length?`Encontré el pedido <b>${esc(o.id)}</b>: ${o.lines.length} línea(s), total ${money(o.total)}.`:'<span class="warn">No encontré productos todavía.</span>'}
+});
+
+
+/* ---- armar bolsita ---- */
+const AC=[['todo','Todo'],['spa','Spa'],['maquillaje','Maquillaje'],['labios','Labios'],['piel','Piel'],['accesorios','Accesorios'],['kits','Piezas de kits'],['sorpresa','Solo sorpresa']];
+let A=LS.get('bm_armar',{lv:'n1',g:'sorprendeme',items:{},cat:'todo',q:'',for:''});
+const saveA=()=>LS.set('bm_armar',A);
+function aCalc(){
+  const l=LV.find(v=>v.id===A.lv);const ids=Object.entries(A.items).filter(([,q])=>q>0);
+  let val=0,spv=0,cst=0,n=0,miss=0,cort=0;
+  ids.forEach(([i,q])=>{const p=PM[i];const isC=l.cortesia.includes(i);n+=isC?0:q;val+=p.price*q;spv+=(isC?0:p.sp)*q;const c=cost(i);if(c===null&&p.price>0)miss++;cst+=(c||0)*q});
+  const emp=l.empaque;
+  return {l,ids,val,spv,cst,n,miss,emp,gan:l.price-cst-emp,room:l.price-emp-(l.cort_costo||0)-spv};
+}
+function renderArmar(){
+  $('aLv').innerHTML=LV.map(l=>`<button class="chip" data-alv="${l.id}" aria-pressed="${A.lv===l.id}">${esc(l.name)} · ${money(l.price)}</button>`).join('');
+  $('aG').innerHTML=Object.entries(G).map(([id,n])=>`<button class="chip" data-ag="${id}" aria-pressed="${A.g===id}">${esc(n)}</button>`).join('');
+  $('aCat').innerHTML=AC.map(([id,n])=>`<button class="chip" data-acat="${id}" aria-pressed="${A.cat===id}">${n}</button>`).join('');
+  if($('aFor').value!==A.for)$('aFor').value=A.for;
+  const r=aCalc(),q=A.q.trim().toLowerCase();
+  const list=P.filter(p=>!(p.cat==='kits'&&!p.kit&&P.some(u=>u.kit===p.id))||A.cat==='todo').filter(p=>{
+    if(A.cat==='kits')return !!p.kit; if(A.cat==='sorpresa')return p.only; if(A.cat!=='todo')return p.cat===A.cat&&!p.kit; return true}).filter(p=>!q||p.name.toLowerCase().includes(q));
+  $('aPicks').innerHTML=list.map(p=>{const fit=r.room>0&&p.sp<=r.room&&!p.only;return `<button class="pk${fit?' fit':''}" data-apk="${p.id}">${esc(p.name)}<small>${p.price?money(p.price):'cortesía'}${p.price?' · sorpresa '+money(p.sp):''}${A.items[p.id]?' · ✓ '+A.items[p.id]:''}</small></button>`}).join('')||'<p class="note">No hay productos con ese nombre.</p>';
+  const l=r.l,pct=Math.min(100,Math.round(r.n/l.items*100)),vpct=Math.min(100,Math.round(r.val/l.price*100));
+  let tip='';
+  if(!r.ids.length)tip=`<div class="tip ok">Empieza tocando las cositas que vas metiendo. Esta bolsita lleva ${l.items} productos y ${l.cortesia.length===1?'un regalito':l.cortesia.length+' regalitos'} (${l.cortesia.map(c=>esc(PM[c].name)).join(', ')}).</div>`;
+  else if(r.room>=2000){const left=Math.max(1,l.items-r.n),tgt=r.room/left,seen=new Set();const ideas=P.filter(p=>!p.only&&p.price>0&&p.sp<=r.room&&!A.items[p.id]&&!(p.cat==='kits'&&!p.kit)).sort((a,b)=>Math.abs(a.sp-tgt)-Math.abs(b.sp-tgt)).filter(p=>{const k=p.kit||p.cat;if(seen.has(k))return false;seen.add(k);return true}).slice(0,5);
+    tip=`<div class="tip ok">Todavía le cabe hasta ${money(r.room)} en productos (precio sorpresa)${l.items-r.n>1?', unos '+money(r.room/(l.items-r.n))+' por cada una de las '+(l.items-r.n)+' que faltan':''}.${ideas.length?' Por ejemplo: '+ideas.map(p=>esc(p.name)+' ('+money(p.sp)+')').join(', ')+'.':''}</div>`}
+  else if(r.room>=-1500)tip=`<div class="tip ok">¡Quedó justa! Ya no le metas más productos, solo los regalitos de cortesía.</div>`;
+  else tip=`<div class="tip warn">Te pasaste por ${money(-r.room)}. Estás dando más de lo que cobra esta bolsita. Quita algo o cámbialo por algo más barato.</div>`;
+  if(r.val<l.price&&r.n>=l.items)tip+=`<div class="tip warn">Ojo: en la tienda todo esto vale ${money(r.val)}, menos de lo que pagó la clienta (${money(l.price)}). Agrégale algo para que valga la pena.</div>`;
+  $('aSum').innerHTML=`<div class="note">Bolsita ${esc(l.name)} · la clienta pagó</div><div class="big">${money(l.price)}</div>
+   <div class="note" style="margin-top:10px">Productos: ${r.n} de ${l.items}</div><div class="bar"><i class="${r.n>=l.items?'ok':''}" style="width:${pct}%"></i></div>
+   <div class="note">Valor en tienda: ${money(r.val)} de ${money(l.price)}</div><div class="bar"><i class="${r.val>=l.price?'ok':''}" style="width:${vpct}%"></i></div>
+   ${tip}
+   <ul class="al">${r.ids.map(([i,q])=>`<li><span>${esc(PM[i].name)}${l.cortesia.includes(i)?' <span class="flag">cortesía</span>':''}<br><small class="note">${q} × ${PM[i].price?money(PM[i].price):'regalo'}</small></span><button data-adec="${i}" aria-label="Quitar uno">−</button><button data-ainc="${i}" aria-label="Agregar otro">+</button></li>`).join('')}</ul>
+   <div class="kv"><span>Valor en tienda</span><span>${money(r.val)}</span><span>Tu costo de productos</span><span>${money(r.cst)}</span><span>Bolsa, aluminio y pegatina</span><span>${money(r.emp)}</span>
+   <span><b>Tu ganancia</b></span><span class="${r.gan>0?'ok':'warn'}">${money(r.gan)}${l.price?' ('+Math.round(r.gan/l.price*100)+'%)':''}</span></div>
+   ${r.miss?`<p class="warn" style="margin:0">Faltan ${r.miss} costos. Ponlos en Catálogo y costos para que la ganancia sea exacta.</p>`:''}
+   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn ghost" id="aCopy">Copiar lista</button><button class="btn ghost" id="aClear">Empezar otra</button></div>`;
+}
+function aText(){const r=aCalc();return `Bolsita ${r.l.name}${A.for?' · '+A.for:''}\n`+r.ids.map(([i,q])=>`• ${q} × ${PM[i].name}`).join('\n')+`\nValor en tienda: ${money(r.val)} · Cobrado: ${money(r.l.price)} · Ganancia: ${money(r.gan)}`}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.alv){A.lv=d.alv;saveA();renderArmar();return}
+  if(d.ag){A.g=d.ag;saveA();renderArmar();return}
+  if(d.acat){A.cat=d.acat;saveA();renderArmar();return}
+  if(d.apk){A.items[d.apk]=(A.items[d.apk]||0)+1;saveA();renderArmar();return}
+  if(d.ainc){A.items[d.ainc]++;saveA();renderArmar();return}
+  if(d.adec){A.items[d.adec]--;if(A.items[d.adec]<=0)delete A.items[d.adec];saveA();renderArmar();return}
+  if(b.id==='aMenu'){const l=LV.find(v=>v.id===A.lv);A.items={};[...l.menus[A.g],...l.cortesia].forEach(i=>A.items[i]=(A.items[i]||0)+1);saveA();renderArmar();return}
+  if(b.id==='aClear'){if(b.dataset.sure){A.items={};A.for='';saveA();renderArmar()}else{b.dataset.sure='1';b.textContent='Toca otra vez para vaciar'}return}
+  if(b.id==='aCopy'){try{navigator.clipboard.writeText(aText()).then(()=>b.textContent='¡Copiada!',()=>b.textContent='No se pudo copiar')}catch(_){b.textContent='No se pudo copiar'}}
+});
+document.addEventListener('input',e=>{if(e.target.id==='aQ'){A.q=e.target.value;renderArmar()}if(e.target.id==='aFor'){A.for=e.target.value;saveA()}});
+
+/* ---- recuperar inversión ---- */
+const DEFINV=[{n:'Temu: productos',v:1608420},{n:'Temu: bolsas de regalo, mini bolsas, bolsitas de aluminio y pegatinas',v:143519},{n:'Temu: soporte de cámara para los videos',v:21279},{n:'Mayorista: kits, masajeadores y mascarillas',v:732450}];
+const DEFM={ver:2,inv:DEFINV,extra:[],meta:0};
+const clone=o=>JSON.parse(JSON.stringify(o));
+function upM(m){m=clone(m||{});const v=m.ver;m={...clone(DEFM),...m};if(m.inv.length===2&&m.inv[0].v===1773218&&m.inv[1].v===732450)m.inv=clone(DEFINV);m.ver=2;return m}
+let M=upM(LS.get('bm_money',null)||{});
+function saveM(){LS.set('bm_money',M);if(db){try{db.doc('config/money').set(clone(M)).catch(()=>{})}catch(_){}}}
+const OPEN={};
+function renderRecup(){
+  ['inv','ext','meta'].forEach(k=>{const el=$('d'+k[0].toUpperCase()+k.slice(1));if(el)OPEN[k]=el.open});
+  const inv=M.inv.reduce((a,x)=>a+x.v,0);
+  const fromOrders=orders.filter(o=>o.status!=='nuevo').reduce((a,o)=>a+(o.total||0),0);
+  const extra=M.extra.reduce((a,x)=>a+x.v,0),sold=fromOrders+extra;
+  const meta=M.meta||inv,gan=Math.max(0,sold-inv);
+  const p1=inv?Math.min(100,sold/inv*100):0,p2=meta?Math.min(100,gan/meta*100):0;
+  const done=sold>=inv&&inv>0;
+  $('recup').innerHTML=`<h2>¿Ya recuperamos lo invertido?</h2>
+  <div class="rrow" style="margin-top:8px"><span>Vendido: ${money(sold)}</span><span>Invertido: ${money(inv)}</span></div>
+  <div class="track" role="img" aria-label="Recuperado ${Math.round(p1)}%"><i class="inv" style="width:${p1}%"></i><b>${done?'¡Recuperado! 🎉':Math.round(p1)+'% recuperado · faltan '+money(inv-sold)}</b></div>
+  ${done?`<div class="rrow" style="margin-top:12px"><span>Ganancia: <span class="ok">${money(gan)}</span></span><span>Meta: ${money(meta)}</span></div>
+  <div class="track" role="img" aria-label="Ganancia ${Math.round(p2)}% de la meta"><i class="gan" style="width:${p2}%"></i><b>${gan>=meta?'¡Meta cumplida! 💚':Math.round(p2)+'% de la meta'}</b></div>`:
+  `<p class="note" style="margin:4px 0 0">Cuando la barra rosada se llene, sale la barra verde con tu ganancia.</p>`}
+  <p class="note" style="margin:6px 0 0">Cuentan los pedidos marcados como pagado, empacado o enviado (${money(fromOrders)}), más las ventas por fuera (${money(extra)}).</p>
+  <details id="dInv" ${OPEN.inv?'open':''}><summary>Lo invertido (${money(inv)})</summary><p class="note" style="margin:4px 0">Esto es lo que yo calculé con tus carritos. Toca cualquier nombre o valor para cambiarlo.</p><ul class="rlist">${M.inv.map((x,i)=>`<li><input value="${esc(x.n)}" data-ek="inv" data-ei="${i}" data-ef="n" aria-label="Nombre"><input class="rv" inputmode="numeric" value="${x.v.toLocaleString('es-CO')}" data-ek="inv" data-ei="${i}" data-ef="v" aria-label="Valor"><button data-rminv="${i}" aria-label="Quitar">×</button></li>`).join('')}</ul>
+   <div class="radd"><input id="invN" placeholder="Ej: Audífonos, envío de Temu"><input id="invV" inputmode="numeric" placeholder="Valor"><button class="btn" id="invAdd">Agregar</button></div></details>
+  <details id="dExt" ${OPEN.ext?'open':''}><summary>Ventas por fuera de la página (${money(extra)})</summary><p class="note" style="margin:4px 0">Lo que vendas en persona o por Instagram sin pedido en el panel.</p><ul class="rlist">${M.extra.map((x,i)=>`<li><input value="${esc(x.n)}" data-ek="extra" data-ei="${i}" data-ef="n" aria-label="Nombre"><input class="rv" inputmode="numeric" value="${x.v.toLocaleString('es-CO')}" data-ek="extra" data-ei="${i}" data-ef="v" aria-label="Valor"><button data-rmext="${i}" aria-label="Quitar">×</button></li>`).join('')}</ul>
+   <div class="radd"><input id="extN" placeholder="Ej: 2 diademas a Caro"><input id="extV" inputmode="numeric" placeholder="Valor"><button class="btn" id="extAdd">Agregar</button></div></details>
+  <details id="dMeta" ${OPEN.meta?'open':''}><summary>Meta de ganancia (${money(meta)})</summary><div class="radd" style="grid-template-columns:minmax(0,1fr) auto"><input id="metaV" inputmode="numeric" placeholder="Si lo dejas vacío, la meta es volver a ganar lo invertido" value="${M.meta||''}"><button class="btn" id="metaSet">Guardar</button></div></details>`;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;const num=id=>+($(id).value.replace(/\D/g,''))||0;
+  if(b.id==='invAdd'||b.id==='extAdd'){const k=b.id==='invAdd'?'inv':'extra',p=b.id==='invAdd'?'inv':'ext';const v=num(p+'V'),n=$(p+'N').value.trim()||(k==='inv'?'Compra':'Venta');if(!v)return;M[k].push({n,v});saveM();renderRecup();return}
+  if(d.rminv){M.inv.splice(+d.rminv,1);saveM();renderRecup();return}
+  if(d.rmext){M.extra.splice(+d.rmext,1);saveM();renderRecup();return}
+  if(b.id==='metaSet'){M.meta=num('metaV');saveM();renderRecup();return}
+});
+document.addEventListener('change',e=>{const d=e.target.dataset;if(!d.ek)return;const it=M[d.ek][+d.ei];if(!it)return;
+  if(d.ef==='v'){it.v=+(e.target.value.replace(/\D/g,''))||0}else{it.n=e.target.value.trim()||it.n}saveM();renderRecup()});
+
+
+// ---- Copiar / pegar cambios entre dispositivos ----
+const b64e=t=>btoa(unescape(encodeURIComponent(t))),b64d=t=>decodeURIComponent(escape(atob(t)));
+function snapshot(){return {v:1,at:new Date().toISOString(),orders:clone(orders),costs:clone(costs),money:clone(M),armar:clone(A)}}
+$('syCopy').onclick=async()=>{const code='MONCHERRY:'+b64e(JSON.stringify(snapshot()));$('syBox').hidden=false;$('syIn').hidden=true;$('syOut').hidden=false;$('syTxt').value=code;
+  let ok=false;try{await navigator.clipboard.writeText(code);ok=true}catch(_){}
+  if(!ok){$('syTxt').focus();$('syTxt').select();try{ok=document.execCommand('copy')}catch(_){}}
+  $('syNote').textContent=ok?'Listo, el código quedó copiado. Tiene '+orders.length+' pedidos.':'No pude copiarlo solo: mantén presionado el texto de arriba y cópialo.'};
+$('syPaste').onclick=()=>{$('syBox').hidden=false;$('syOut').hidden=true;$('syIn').hidden=false;$('syPasteTxt').value='';$('syNote').textContent='';$('syPasteTxt').focus()};
+$('syCancel').onclick=()=>{$('syBox').hidden=true};
+$('syApply').onclick=async()=>{let d;const t=$('syPasteTxt').value.trim().replace(/\s+/g,'');
+  try{if(!t.startsWith('MONCHERRY:'))throw 0;d=JSON.parse(b64d(t.slice(10)));if(d.v!==1)throw 0}catch(_){$('syNote').textContent='Ese código no se ve bien. Cópialo completo otra vez desde el otro dispositivo.';return}
+  const ids=new Set(orders.map(o=>o.id));let nuevos=0;
+  for(const o of (d.orders||[])){if(!ids.has(o.id))nuevos++;if(db){try{await db.doc('orders/'+o.id).set(clone(o))}catch(_){}}else{orders=orders.filter(x=>x.id!==o.id).concat(clone(o))}}
+  if(!db)LS.set('bm_orders',orders);
+  if(d.costs){costs={...(DATA.defcost||{}),...clone(d.costs)};saveCosts()}
+  if(d.money){M=upM(clone(d.money));saveM()}
+  if(d.armar){A=clone(d.armar);saveA()}
+  renderOrders();renderCosts();renderMenus();renderArmar();renderRecup();
+  $('syIn').hidden=true;$('syNote').textContent='¡Listo! Se aplicaron los cambios ('+nuevos+' pedidos nuevos, del '+new Date(d.at).toLocaleString('es-CO')+').'};
+orders=LS.get('bm_orders',[]);costs={...(DATA.defcost||{}),...LS.get('bm_costs',{})};
+renderOrders();renderMenus();renderCosts();renderArmar();
+$('storeNote').textContent='Conectando con el panel…';
+(async()=>{
+  const timer=setTimeout(()=>{if(!db)$('storeNote').textContent='Guardando en este navegador. Si abres el panel en otro celular, no verás estos pedidos.'},10000);
+  try{db=await window.claude?.use?.('db')}catch(_){db=null}
+  if(!db){clearTimeout(timer);$('storeNote').textContent='Guardando en este navegador. Si abres el panel en otro celular, no verás estos pedidos.';return}
+  clearTimeout(timer);$('storeNote').textContent='Los pedidos se guardan en tu panel y los ves desde cualquier dispositivo.';
+  db.collection('orders').onSnapshot(s=>{orders=s.docs.map(d=>({...d.data(),id:d.id}));renderOrders()},()=>{$('storeNote').textContent='No pude leer los pedidos guardados.'});
+  try{const m=await db.doc('config/money').get();if(m.exists){const old=m.data();M=upM(old);if(JSON.stringify(M)!==JSON.stringify(old))saveM();else LS.set('bm_money',M)}else saveM();renderRecup()}catch(_){}
+  try{const c=await db.doc('config/costs').get();if(c.exists&&c.data().c){costs={...(DATA.defcost||{}),...c.data().c};renderCosts();renderMenus();renderArmar()}}catch(_){}
+})();
+}
+</script>
+</body>
+</html>
